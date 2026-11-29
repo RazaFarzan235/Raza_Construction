@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+_pdf_images
+_extract_scan.js
+_extract_jpg.js
+_dims.js
