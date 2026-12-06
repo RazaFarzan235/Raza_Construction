@@ -12,7 +12,7 @@ export const company = {
   )}`,
 };
 
-export const places = ["Khar West", "Panvel", "Nerul", "Westend", "Ghatkopar"];
+export const places = ["Khar West", "Panvel", "Nerul", "Westend", "Ghatkopar", "Saki Naka"];
 
 export const values = [
   {
@@ -103,6 +103,70 @@ export const filters = [
 ];
 
 export const projects = [
+  {
+    id: "spenta-palazzio",
+    title: "Spenta Palazzio",
+    location: "Saki Naka, Andheri East",
+    filter: "ongoing",
+    status: "In progress",
+    tone: "gold",
+    summary:
+      "Repairing work on the residential building at Safed Pul — external plaster, exposed reinforcement, and curing of A wing.",
+    scope:
+      "Repairing work: external plaster, steel repair where the cover has broken away, and curing of A wing.",
+    work: [
+      {
+        title: "Plaster repair",
+        text: "External plaster is being made good — a repair band on the wall, a keyed scratch coat, and fresh plaster at the junctions.",
+      },
+      {
+        title: "Steel repair",
+        text: "Broken cover has been opened so the rusted reinforcement can be treated and built back.",
+      },
+      {
+        title: "Curing",
+        text: "Curing of A wing is underway.",
+      },
+    ],
+    meta: [
+      ["Site", "Spenta Palazzio"],
+      [
+        "Address",
+        "CTS 832 B, Aditya Mill Compound, Safed Pul, Andheri–Kurla Road, Saki Naka, Andheri East, Mumbai",
+      ],
+      ["Status", "Work in progress"],
+      ["On site", "Plaster repair, steel repair, and curing of A wing"],
+    ],
+    images: [
+      {
+        src: "/projects/spenta-building.jpg",
+        caption: "Spenta Palazzio, Saki Naka — building view",
+      },
+      {
+        src: "/projects/spenta-plaster.jpg",
+        caption: "External plaster repair band",
+      },
+      {
+        src: "/projects/spenta-scratch.jpg",
+        caption: "Keyed scratch coat on the repair patch",
+      },
+      {
+        src: "/projects/spenta-corner.jpg",
+        caption: "Fresh plaster at the wall junction",
+      },
+      {
+        src: "/projects/spenta-steel.jpg",
+        caption: "Exposed reinforcement where the cover has broken away",
+      },
+    ],
+    videos: [
+      {
+        src: "/projects/spenta-curing.mp4",
+        poster: "/projects/spenta-building.jpg",
+        caption: "Curing of A wing",
+      },
+    ],
+  },
   {
     id: "omkaar-pride",
     title: "Omkaar Pride",

@@ -80,8 +80,8 @@ export default function Contact() {
           <h2>Talk to {company.name}</h2>
           <p>
             We work across {company.region}, including Khar West, Panvel,
-            Nerul, and Ghatkopar. Call, write, or send the enquiry and we will pick it up from
-            there.
+            Nerul, Ghatkopar, and Saki Naka. Call, write, or send the enquiry
+            and we will pick it up from there.
           </p>
           <dl>
             <div>

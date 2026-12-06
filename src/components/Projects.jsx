@@ -85,10 +85,10 @@ export default function Projects() {
           </p>
           <h2>Projects, divided by where the work stands.</h2>
           <p>
-            Two live towers — Omkaar Pride at Ghatkopar and DDSR Dreamwood at
-            Nerul — then a flagship finish in Khar West, and completed repairs
-            and interiors. Open any project for the photographs, and for site
-            video where we have it.
+            Live work at Spenta Palazzio in Saki Naka, Omkaar Pride in
+            Ghatkopar, and DDSR Dreamwood in Nerul — then a flagship finish in
+            Khar West, and completed repairs and interiors. Open any project
+            for the photographs, and for site video where we have it.
           </p>
         </div>
         <div className="filters" role="tablist" aria-label="Filter projects">
