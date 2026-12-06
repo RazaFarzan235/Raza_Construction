@@ -827,13 +827,18 @@ textarea {
   z-index: 60;
   background: rgba(9, 24, 43, 0.72);
   display: grid;
-  place-items: center;
-  padding: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  justify-items: center;
+  padding: 12px;
+  overflow: hidden;
 }
 
 .dialog-frame {
   position: relative;
   width: min(1040px, 100%);
+  max-width: 100%;
+  min-width: 0;
   max-height: min(92vh, 860px);
   display: flex;
 }
@@ -870,55 +875,70 @@ textarea {
 
 .modal {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   max-height: min(92vh, 860px);
-  overflow: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
   background: var(--paper);
   box-shadow: var(--shadow);
 }
 
 .modal-layout {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  min-width: 0;
   min-height: 100%;
 }
 
 .modal-photo {
   position: relative;
+  min-width: 0;
+  max-width: 100%;
   background: var(--navy-deep);
-  min-height: 320px;
+  min-height: 240px;
   display: grid;
   place-items: center;
+  overflow: hidden;
 }
 
 .modal-photo > img,
 .modal-photo > video {
   width: 100%;
-  height: 100%;
-  max-height: 78vh;
+  max-width: 100%;
+  height: auto;
+  max-height: min(70vh, 640px);
   object-fit: contain;
+  object-position: center;
   background: #000;
+  display: block;
 }
 
 .photo-nav {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  z-index: 2;
   width: 42px;
   height: 42px;
   border: 0;
+  border-radius: 4px;
   background: var(--gold);
   color: var(--navy-deep);
   font-size: 1.8rem;
   line-height: 1;
   cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0;
 }
 
 .photo-nav.prev {
-  left: 10px;
+  left: 8px;
 }
 
 .photo-nav.next {
-  right: 10px;
+  right: 8px;
 }
 
 .modal-copy {
@@ -1378,6 +1398,19 @@ a:focus-visible {
 
   .modal-copy {
     padding-top: 1.3rem;
+  }
+
+  .modal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .photo-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .photo-nav.next {
+    right: 10px;
   }
 }
 
