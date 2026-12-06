@@ -79,8 +79,8 @@ export default function Contact() {
         <div className="contact-card">
           <h2>Talk to {company.name}</h2>
           <p>
-            We work across {company.region}, including Khar West, Panvel, and
-            Nerul. Call, write, or send the enquiry and we will pick it up from
+            We work across {company.region}, including Khar West, Panvel,
+            Nerul, and Ghatkopar. Call, write, or send the enquiry and we will pick it up from
             there.
           </p>
           <dl>

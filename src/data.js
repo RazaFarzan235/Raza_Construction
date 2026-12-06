@@ -4,7 +4,7 @@ export const company = {
   established: 2024,
   phoneDisplay: "+91 77387 06673",
   phoneTel: "+917738706673",
-  email: "rtrctprojects@gmail.com",
+  email: "raza.construction43@gmail.com",
   region: "Mumbai & Navi Mumbai",
   instagram: "https://www.instagram.com/raza_construction43?gwpx=ZjlpZGFwMmcyYjNv",
   whatsapp: `https://wa.me/917738706673?text=${encodeURIComponent(
@@ -12,7 +12,7 @@ export const company = {
   )}`,
 };
 
-export const places = ["Khar West", "Panvel", "Nerul", "Westend"];
+export const places = ["Khar West", "Panvel", "Nerul", "Westend", "Ghatkopar"];
 
 export const values = [
   {
@@ -97,24 +97,106 @@ export const steps = [
 
 export const filters = [
   { id: "all", label: "All work" },
+  { id: "ongoing", label: "In progress" },
   { id: "flagship", label: "Flagship" },
   { id: "completed", label: "Completed" },
-  { id: "ongoing", label: "Ongoing" },
 ];
 
 export const projects = [
+  {
+    id: "omkaar-pride",
+    title: "Omkaar Pride",
+    location: "Ghatkopar, Pant Nagar",
+    filter: "ongoing",
+    status: "In progress",
+    tone: "gold",
+    summary:
+      "Shuttering, steel, and casting on a residential tower at Pant Nagar, Ghatkopar. The site is live.",
+    scope: "Shuttering work, steel work, and casting work.",
+    work: [
+      {
+        title: "Shuttering",
+        text: "Formwork is going up for the members being cast.",
+      },
+      {
+        title: "Steel work",
+        text: "Reinforcement is fixed and tied before each pour.",
+      },
+      {
+        title: "Casting",
+        text: "Concrete is placed once the shutter and steel are ready.",
+      },
+    ],
+    meta: [
+      ["Location", "Pant Nagar, Ghatkopar"],
+      ["Status", "Work in progress"],
+      ["On site", "Shuttering, steel, and casting"],
+    ],
+    images: [
+      {
+        src: "/projects/omkaar-render.jpg",
+        caption: "Omkaar Pride, Ghatkopar — project view",
+      },
+      {
+        src: "/projects/omkaar-shutter.jpg",
+        caption: "Shuttering and steel on site",
+      },
+      {
+        src: "/projects/omkaar-pour.jpg",
+        caption: "Concrete moved up the scaffold for casting",
+      },
+      {
+        src: "/projects/omkaar-cast.jpg",
+        caption: "Casting into the shutter",
+      },
+    ],
+    videos: [
+      {
+        src: "/projects/omkaar-video-1.mp4",
+        poster: "/projects/omkaar-shutter.jpg",
+        caption: "Site video — shuttering, steel, and casting",
+      },
+      {
+        src: "/projects/omkaar-video-2.mp4",
+        poster: "/projects/omkaar-pour.jpg",
+        caption: "Site video — shuttering, steel, and casting",
+      },
+      {
+        src: "/projects/omkaar-video-3.mp4",
+        poster: "/projects/omkaar-cast.jpg",
+        caption: "Site video — shuttering, steel, and casting",
+      },
+    ],
+  },
   {
     id: "dreamwood",
     title: "DDSR Dreamwood",
     location: "Nerul, Sector 13",
     filter: "ongoing",
-    status: "Ongoing",
+    status: "In progress",
     tone: "gold",
-    featured: true,
     summary:
       "RCC labour works on a residential tower — shuttering, steel, concrete, blockwork, and plaster — across a large built-up area.",
     scope:
       "RCC labour work: shuttering, steel work, concrete, block work, and plaster.",
+    work: [
+      {
+        title: "Shuttering",
+        text: "Slab and column formwork on the tower.",
+      },
+      {
+        title: "Steel",
+        text: "Reinforcement fixed ahead of each pour.",
+      },
+      {
+        title: "Concrete",
+        text: "Slab casting in progress on site.",
+      },
+      {
+        title: "Block & plaster",
+        text: "Blockwork and plaster follow the structure.",
+      },
+    ],
     meta: [
       ["Area", "Approx. 3 lakh built-up sq. ft."],
       ["On site", "18,500 sq. ft. shuttering and slab casting"],
